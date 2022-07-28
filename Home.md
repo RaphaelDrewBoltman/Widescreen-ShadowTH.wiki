@@ -1,1 +1,1 @@
-Welcome to the Widescreen-ShadowTH wiki!
+[How to use and play Widescreen-ShadowTH on Reloaded II Mod Loader](https://github.com/RaphaelDrewBoltman/Widescreen-ShadowTH/wiki/How-to-use-and-play-Widescreen-ShadowTH-on-Reloaded-II-Mod-Loader)
