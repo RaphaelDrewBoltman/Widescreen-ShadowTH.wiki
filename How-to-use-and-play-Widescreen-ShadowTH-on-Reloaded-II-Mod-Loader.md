@@ -1,4 +1,4 @@
-### This mod has compatibility with Reloaded II, the universal mod loader created by Sewer56/Sewer56lol. To use this port you first need to follow the instructions below.
+### This mod has compatibility with [Reloaded II](https://github.com/Reloaded-Project/Reloaded-II), the universal mod loader created by Sewer56/Sewer56lol. To use this port you first need to follow the instructions below.
 
 ***
 
