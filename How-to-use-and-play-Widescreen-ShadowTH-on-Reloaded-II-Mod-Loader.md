@@ -1,4 +1,4 @@
-### This mod has compatibility with Realoded II, the universal mod loader created by Sewer56/Sewer56lol. To use this port you first need to follow the instructions below.
+### This mod has compatibility with Reloaded II, the universal mod loader created by Sewer56/Sewer56lol. To use this port you first need to follow the instructions below.
 
 ***
 
@@ -6,7 +6,7 @@
 
 ![image](https://user-images.githubusercontent.com/50070802/181631182-7da7fe3e-61f8-47b2-9eec-0eb39249c686.png)
 
-2. Go to the Filesystem, right-click in the Disk icon/"Disc - GUPE8P" and then click in "Extract Entire Disk...":
+2. Go to the Filesystem, right-click in the Disc icon/"Disc - GUPE8P" and then click in "Extract Entire Disk...":
 ![image](https://user-images.githubusercontent.com/50070802/181631536-f6e22e30-a5de-460c-9d9d-7e3c5e8325b8.png)
 
 3. After that, you'll have to create a folder called "SHADOWTHEHEDGEHOG". Make sure the new folder is next to your Dolphin.exe:
@@ -23,7 +23,7 @@
 
 6. Click on "Edit Application" and add the following Argument Command:
 
-<u><b>-b -e "Your Dolphin Emulator folder loaction\SHADOWTHEHEDGEHOG\sys\main.dol"</b></u>
+<u><b>-b -e "Your Dolphin Emulator folder location\SHADOWTHEHEDGEHOG\sys\main.dol"</b></u>
 
 ![image](https://user-images.githubusercontent.com/50070802/181632991-b842a465-ade5-4042-b50e-0bfa550b6377.png)
 ![image](https://user-images.githubusercontent.com/50070802/181633143-bf4222e3-cc1b-4e09-865e-8f97436e5ac2.png)
@@ -31,7 +31,7 @@
 7. Download "shadowthehedgehog.guis.widescreenrevamp" and extract with the same name as in the zip file in Reloaded's "mods" folder:
 ![image](https://user-images.githubusercontent.com/50070802/181634398-c702f2ca-cd4e-4716-a198-844a46f46c0d.png)
 
-8. If the mod is not in the game's list, go to the Manage Mods tab on Reloaded II, serach for the mod and enable the option for "dolphin.exe" or in this case for Shadow The Hedgehog:
+8. If the mod is not in the game's list, go to the Manage Mods tab on Reloaded II, search for the mod and enable the option for "dolphin.exe" or in this case for Shadow The Hedgehog:
 ![image](https://user-images.githubusercontent.com/50070802/181634660-4524d65f-de03-433c-b2f8-d38d3b80d50c.png)
 
 9. Enable the mod by going to your game tab on R-II and check the box:
